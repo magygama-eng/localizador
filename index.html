@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon • Tiempo Real</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Fondo con efecto glassmorphism -->
+        <div class="card">
+            <div class="header">
+                <h1>Horizon</h1>
+                <p class="subtitle">Tiempo real</p>
+            </div>
+
+            <!-- Hora -->
+            <div class="time-section">
+                <div id="time" class="time">00:00:00</div>
+                <div id="period" class="period">AM</div>
+            </div>
+
+            <!-- Fecha -->
+            <div id="date" class="date">Lunes, 20 de abril de 2026</div>
+
+            <!-- Ubicación -->
+            <div class="location-section">
+                <div class="location-icon">📍</div>
+                <div>
+                    <div id="city" class="city">Cargando ubicación...</div>
+                    <div id="country" class="country"></div>
+                </div>
+            </div>
+
+            <!-- Información adicional -->
+            <div class="footer-info">
+                <div class="timezone" id="timezone">UTC-05:00</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
